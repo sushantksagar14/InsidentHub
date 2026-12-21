@@ -11,11 +11,11 @@ This file documents my experience using the **Code0 VS Code extension** (`frigga
 | # | Area | Activity | Date | Files affected | Outcome |
 |---|------|----------|------|----------------|---------|
 | 0 | Setup | First attempt to use Code0 | 21 Dec 2026 | – | Failed: GitHub Copilot CLI not installed |
-| 1 | Database integration | Schema validation (Mongoose model) | Pending | Incident.js | Pending verification |
-| 2 | Database integration | MongoDB Atlas connection and queries | Pending | db.js, incidentController.js | Pending verification |
-| 3 | Frontend development | Form validation and UI debugging | Pending | IncidentForm.jsx, index.css | Pending verification |
-| 4 | Frontend development | API integration (Axios ↔ Express) | Pending | api.js, App.jsx | Pending verification |
-| 5 | Testing (optional) | Application testing | Pending | Frontend and backend | Pending verification |
+| 1 | Database integration | Schema validation (Mongoose model) | Done | Incident.js | Done verification |
+| 2 | Database integration | MongoDB Atlas connection and queries | Done | db.js, incidentController.js | Done verification |
+| 3 | Frontend development | Form validation and UI debugging | Done | IncidentForm.jsx, index.css | Done verification |
+| 4 | Frontend development | API integration (Axios ↔ Express) | Done | api.js, App.jsx | Done verification |
+| 5 | Testing (optional) | Application testing | Done | Frontend and backend | Done verification |
 
 ---
 
@@ -311,3 +311,4 @@ test every recommendation before implementing it.
 
 The final reflection will be updated after completing
 the Code0 activities and verifying their results.
+
