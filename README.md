@@ -308,14 +308,12 @@ See [TESTING.md](TESTING.md) for the full checklist of tests performed and their
 
 ## Code0 Usage
 
-The Code0 VS Code extension was used during development for:
+The Code0 VS Code extension is used in two areas of this project:
 
-1. Database schema validation
-2. Backend API error handling
-3. Frontend validation and debugging
-4. Application testing
+1. **Database integration**: Mongoose schema validation, the MongoDB Atlas connection and queries
+2. **Frontend development**: form validation, UI debugging and API integration
 
-Prompts, suggestions, changes made and how each was independently verified are documented in [CODE0_USAGE.md](CODE0_USAGE.md).
+Each activity's prompt, Code0's suggestion, the changes made and how the result was independently checked are documented in [CODE0_USAGE.md](CODE0_USAGE.md), including setup issues.
 
 ---
 
